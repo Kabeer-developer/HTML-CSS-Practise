@@ -49,3 +49,12 @@ body{
 .form_control input{
    padding: 3px;
 }
+
+#submit {
+    background-color: orangered;
+    padding: 4px;
+    width: 100px;
+    font-size: 15px;
+    color: white;
+    margin:0 auto;
+}
