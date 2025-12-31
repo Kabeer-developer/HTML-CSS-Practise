@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    border:10px solid blue;
+    
+}
+
+.content {
+    margin: 40px 60px;
+}
+.image img {
+    height: 240px;
+    border-radius: 50%;
+}
+
+#profile{
+    display: flex;
+    justify-content: space-between;
+  
+}
+
+#name {
+    font-size: 60px;
+}
+
+.about {
+    font-size: 25px;
+}
+
+.biography div {
+    margin-left: 10px;
+    font-size: 20px;
+}
+.biography li{
+    margin-bottom: 10px;
+}
+
+#more {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    
+}
