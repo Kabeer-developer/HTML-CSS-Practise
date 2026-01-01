@@ -1,0 +1,116 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.sec1 {
+    height: 100vh;
+    background-image: url(main.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.sec1 .subsec1 {
+    display: flex;
+    align-items: baseline;
+    margin-top: 50px;
+}
+
+.subsec1 h1{
+    font-size: 60px;
+}
+.subsec1 h3{
+    font-size: 35px;
+}
+
+.sec1 div {
+   margin-left: 100px;
+}
+
+.sec2 {
+    display: flex;
+   padding: 20px;
+   font-size: 60px;
+   background-color: black;
+   color: white;
+}
+.sec2 div {
+    text-align: center;
+    margin: 0 auto;
+}
+.boxCont {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+    padding: 50px;
+}
+
+
+.box {
+    height: 350px;
+    width: 300px;
+    border: 1px solid white;
+    border-radius: 20px;
+    box-shadow: 5px 5px 3px black;
+    background-color: rgb(246, 239, 239);
+    overflow: hidden;
+}
+.boxCont .box img{
+    height: 140px;
+    width: 100%; 
+    padding-top: 0;
+   
+}
+
+.box .about{
+    padding: 20px;
+}
+.box .about h4{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.sec4{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.sec4 div {
+    padding: 20px 60px;
+    color: white;
+    height: 300px;
+}
+.sec4 p {
+    font-size: 20px;
+    text-align: left;
+}
+.sec4 .contact {
+   background-color: rgba(73, 102, 27, 7);
+}
+
+.sec4 .aboutMe {
+    background-color: rgb(105, 29, 10);
+}
+
+.sec5 {
+    text-align: center;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    font-size: 30px;
+    color: white;
+    background-color: black;
+}
